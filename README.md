@@ -10,9 +10,9 @@ A client-side visual portfolio and motion design showcase built with semantic HT
 
 ## Project Structure
 
-- index.html — Portfolio landing page and section markup.
-- style.css — Custom design system, color palette, and responsive breakpoints.
-- script.js — Navigation listeners, typewriter loop, and ScrollTrigger integration.
+- index.html - Portfolio landing page and section markup.
+- style.css - Custom design system, color palette, and responsive breakpoints.
+- script.js - Navigation listeners, typewriter loop, and ScrollTrigger integration.
 
 ## Author
 
