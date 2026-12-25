@@ -64,10 +64,6 @@ document.addEventListener('DOMContentLoaded', () => {
       y: 30, autoAlpha: 0, duration: 1.2, stagger: 0.12, ease: 'power3.out'
     });
 
-    // subtle blob motion for depth
-    gsap.to('.blob-1', { duration: 18, rotation: 15, y: -20, x: 18, repeat: -1, yoyo: true, ease: 'sine.inOut' });
-    gsap.to('.blob-2', { duration: 22, rotation: -18, y: 24, x: -28, repeat: -1, yoyo: true, ease: 'sine.inOut' });
-
     // Counters
     const counters = document.querySelectorAll('.meta-number');
     counters.forEach(el => {
